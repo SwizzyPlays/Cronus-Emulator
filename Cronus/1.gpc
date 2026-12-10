@@ -1,0 +1,14 @@
+define SWAP = XB360_Y;
+
+main {
+    if (event_press(XB360_LEFT)) combo_run(DoubleSwap);
+}
+
+combo DoubleSwap {
+    set_val(SWAP, 100);
+    wait(40);
+    set_val(SWAP, 0);
+    wait(40);
+    set_val(SWAP, 100);
+    wait(40);
+}

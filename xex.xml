@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<xex>
+  <!-- System DLL so Dashlaunch can load it as a plugin. Change baseaddr if it
+       collides with another plugin you load (each plugin needs its own range). -->
+  <baseaddr addr="0x91A40000"/>
+  <sysdll/>
+  <format>
+    <compressed/>
+  </format>
+  <mediatypes>
+    <default/>
+    <allpackages/>
+  </mediatypes>
+  <gameregion>
+    <all/>
+  </gameregion>
+</xex>
